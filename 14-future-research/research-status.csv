@@ -1,0 +1,107 @@
+file,title,evidence_basis,date,words,external_urls,work_package,priority
+README.md,Udbhav — The Ultimate Launch,lead synthesis,,1620,0,,
+PLAYBOOK.md,Udbhav — The Ultimate Launch Playbook,lead synthesis,,6768,8,,
+00-intent/01-intent-from-first-principles.md,"Your Intent, From First Principles",lead synthesis,,1973,0,,
+00-intent/02-rewritten-brief.md,The Rewritten Brief,lead synthesis,,1072,0,,
+00-intent/03-assumptions-and-open-questions.md,Assumptions and Open Questions,lead synthesis,,1146,0,,
+01-foundations/01-first-principles-of-launch.md,First Principles of Launch,web-researched,2026-11-28,3834,36,,
+01-foundations/02-launch-equation-and-master-framework.md,The Launch Equation and Master Framework,web-researched,2026-11-28,5951,13,,
+01-foundations/03-objectives-and-outcome-map.md,Objectives and Outcome Map,web-researched,2026-11-28,3757,24,,
+01-foundations/04-audience-icp-and-beachhead.md,"Audience, ICP and Beachhead",web-researched,2026-11-28,4328,16,,
+01-foundations/05-positioning-narrative-and-messaging.md,"Positioning, Narrative and Messaging",web-researched,2026-11-28,5712,19,,
+01-foundations/06-virality-and-word-of-mouth-mechanics.md,Virality and Word-of-Mouth Mechanics,web-researched,2026-11-28,4579,21,,
+01-foundations/07-launch-types-timing-and-cadence.md,"Launch Types, Timing and Cadence",web-researched,2026-11-28,4316,25,,
+02-pre-launch/01-launch-readiness-and-time-to-value.md,Launch Readiness and Time-to-Value,knowledge-based,2026-12-03,3040,1,RP-25,P3
+02-pre-launch/02-audience-building-and-waitlists.md,Audience Building and Waitlists,knowledge-based,2026-12-03,2525,0,RP-03,P1
+02-pre-launch/03-beta-seeding-and-social-proof.md,Beta Seeding and Social Proof,knowledge-based,2026-12-03,2548,1,RP-25,P3
+02-pre-launch/04-supporter-and-relationship-mobilization.md,Supporter and Relationship Mobilization,knowledge-based,2026-12-03,2017,2,RP-03,P1
+02-pre-launch/05-validation-and-message-testing.md,Validation and Message Testing,knowledge-based,2026-12-03,2043,0,RP-03,P1
+03-assets/01-website-and-landing-page.md,Website and Landing Page,web-researched,2026-11-28,5197,45,,
+03-assets/02-launch-video-and-demos.md,Launch Video and Demos,knowledge-based,2026-12-03,2690,13,RP-18,P2
+03-assets/03-github-repo-and-readme.md,GitHub Repo and README,web-researched,2026-11-28,6197,59,,
+03-assets/04-docs-quickstart-and-onboarding.md,"Docs, Quickstart and Onboarding",web-researched,2026-11-28,4516,55,,
+03-assets/05-brand-visuals-and-press-kit.md,Brand Visuals and Press Kit,knowledge-based,2026-12-03,1737,5,RP-18,P2
+03-assets/06-launch-content-inventory.md,Launch Content Inventory,knowledge-based,2026-12-03,2530,0,RP-18,P2
+04-channels/00-channel-map-and-prioritization.md,Channel Map and Prioritization,lead synthesis,,3361,7,,
+04-channels/launch-platforms/hacker-news.md,Hacker News (Show HN),web-researched,2026-11-28,5299,38,,
+04-channels/launch-platforms/product-hunt.md,Product Hunt,web-researched,2026-11-28,5105,36,,
+04-channels/launch-platforms/reddit.md,Reddit,web-researched,2026-11-28,7617,79,,
+04-channels/launch-platforms/lobsters-and-tech-aggregators.md,Lobsters and Tech Aggregators,knowledge-based,2026-12-03,2188,11,RP-10,P2
+04-channels/launch-platforms/launch-directories-and-listing-sites.md,Launch Directories and Listing Sites,knowledge-based,2026-12-03,2990,40,RP-10,P2
+04-channels/launch-platforms/maker-and-indie-communities.md,Maker and indie communities,web-researched,2026-11-28,4735,42,,
+04-channels/social/x-twitter.md,X (Twitter),web-researched,2026-11-28,5945,39,,
+04-channels/social/linkedin.md,LinkedIn,web-researched,2026-11-28,5095,28,,
+04-channels/social/youtube.md,YouTube,knowledge-based,2026-11-28,5302,7,RP-12,P2
+04-channels/social/short-form-video.md,"Short-Form Video: TikTok, Instagram Reels and YouTube Shorts",knowledge-based,2026-11-28,4873,7,RP-12,P2
+04-channels/social/bluesky-mastodon-threads.md,"Bluesky, Mastodon and Threads",knowledge-based,2026-12-03,2045,5,RP-13,P2
+04-channels/social/discord-slack-telegram-communities.md,"Discord, Slack and Telegram Communities",knowledge-based,2026-12-03,2785,5,RP-13,P2
+04-channels/developer-ecosystem/github-discovery-and-trending.md,GitHub Discovery and Trending,web-researched,2026-11-28,5770,54,,
+04-channels/developer-ecosystem/package-registries-and-marketplaces.md,Package Registries and Marketplaces,web-researched,2026-11-28,9847,183,,
+04-channels/developer-ecosystem/developer-blogging-platforms.md,Developer Blogging Platforms,web-researched,2026-11-28,3598,32,,
+04-channels/developer-ecosystem/awesome-lists-and-curated-collections.md,Awesome Lists and Curated Collections,web-researched,2026-11-28,4309,43,,
+04-channels/developer-ecosystem/developer-newsletters.md,Developer Newsletters,web-researched,2026-11-28,5212,115,,
+04-channels/developer-ecosystem/ai-and-llm-discovery.md,AI and LLM Discovery: The Seventh Allocator,web-researched,2026-11-28,7413,68,,
+04-channels/international/global-and-regional-channels.md,Global and Regional Channels,knowledge-based,2026-11-28,6266,95,RP-14,P2
+04-channels/amplification/press-and-media-relations.md,Press and Media Relations,knowledge-based,2026-12-03,2981,2,RP-11,P2
+04-channels/amplification/influencers-and-creators.md,Influencers and Creators,knowledge-based,2026-12-03,2538,4,RP-11,P2
+04-channels/amplification/podcasts-and-interviews.md,Podcasts and Interviews,knowledge-based,2026-12-03,2798,3,RP-27,P3
+04-channels/amplification/events-conferences-and-talks.md,"Events, Conferences and Talks",knowledge-based,2026-12-03,2650,7,RP-27,P3
+04-channels/amplification/paid-advertising-and-sponsorships.md,Paid Advertising and Sponsorships,knowledge-based,2026-12-03,3344,3,RP-15,P2
+04-channels/amplification/seo-and-content-marketing.md,SEO and Content Marketing: The Compounding Channel for a Launch,knowledge-based,2026-12-03,2371,1,RP-04,P1
+04-channels/amplification/partnerships-integrations-and-comarketing.md,"Partnerships, Integrations and Co-marketing",knowledge-based,2026-12-03,2708,3,RP-15,P2
+04-channels/amplification/email-and-owned-audience.md,Email and Owned Audience: The Capture Asset That Compounds,knowledge-based,2026-12-03,3162,2,RP-04,P1
+05-launch-execution/01-master-timeline.md,Master Timeline: T-90 to T+90,web-researched,2026-11-28,4479,15,,
+05-launch-execution/02-launch-day-runbook.md,Launch-Day Runbook,web-researched,2026-11-28,7561,25,,
+05-launch-execution/03-launch-week-and-first-30-days.md,Launch Week and the First 30 Days,knowledge-based,2026-12-03,2392,3,RP-16,P2
+05-launch-execution/04-crisis-and-failure-recovery.md,Crisis and Failure Recovery,knowledge-based,2026-12-03,2505,4,RP-16,P2
+05-launch-execution/05-relaunching-and-continuous-launching.md,Relaunching and Continuous Launching,knowledge-based,2026-12-03,2787,3,RP-16,P2
+06-post-launch-growth/01-converting-spikes-into-compounding-assets.md,Converting Spikes into Compounding Assets,knowledge-based,2026-12-03,2412,0,RP-26,P3
+06-post-launch-growth/02-community-and-contributors.md,Community and Contributors,knowledge-based,2026-12-03,2062,0,RP-17,P2
+06-post-launch-growth/03-activation-retention-and-feedback-loops.md,"Activation, Retention and Feedback Loops",knowledge-based,2026-12-03,2243,2,RP-26,P3
+06-post-launch-growth/04-growth-loops-and-product-led-distribution.md,Growth Loops and Product-Led Distribution,knowledge-based,2026-12-03,2232,1,RP-26,P3
+07-monetization-and-funding/01-monetization-models.md,Monetization Models,web-researched,2026-11-28,6512,74,,
+07-monetization-and-funding/02-open-source-sponsorship-and-grants.md,Open Source Sponsorship and Grants,web-researched,2026-11-28,6607,107,,
+07-monetization-and-funding/03-fundraising-and-investor-attention.md,Fundraising and Investor Attention,knowledge-based,2026-12-03,2354,2,RP-05,P1
+07-monetization-and-funding/04-accelerators-programs-and-credits.md,"Accelerators, Programmes and Credits",knowledge-based,2026-12-03,1755,7,RP-05,P1
+07-monetization-and-funding/05-reputation-career-and-ecosystem-capital.md,"Reputation, Career and Ecosystem Capital",knowledge-based,2026-12-03,2047,7,RP-05,P1
+08-measurement/01-metrics-and-kpis.md,Metrics and KPIs,knowledge-based,2026-12-03,2851,0,RP-17,P2
+08-measurement/02-analytics-attribution-and-tooling.md,"Analytics, Attribution and Tooling",knowledge-based,2026-12-03,2242,10,RP-17,P2
+09-scenarios/01-solo-developer-open-source-tool.md,Scenario: Solo Developer Launching an Open-Source Tool (Flagship Worked Example),web-researched,2026-11-28,7828,56,,
+09-scenarios/02-indie-saas-or-bootstrapped-product.md,Scenario: Indie SaaS or Bootstrapped Product,knowledge-based,2026-12-03,2986,7,RP-21,P2
+09-scenarios/03-vc-backed-startup.md,Scenario: VC-Backed Startup Launch,knowledge-based,2026-12-03,3452,4,RP-22,P2
+09-scenarios/04-ai-product-model-or-agent.md,"Scenario: AI Product, Model or Agent",knowledge-based,2026-12-03,3225,7,RP-21,P2
+09-scenarios/05-research-breakthrough-or-paper.md,Scenario: Launching a Research Breakthrough or Paper,knowledge-based,2026-12-03,3952,10,RP-23,P2
+09-scenarios/06-consumer-mobile-app.md,Scenario: Launching a Consumer Mobile App,knowledge-based,2026-12-03,3718,3,RP-23,P2
+09-scenarios/07-hardware-or-physical-product.md,Scenario: Launching a Hardware or Physical Product,knowledge-based,2026-12-03,3619,3,RP-24,P2
+09-scenarios/08-enterprise-b2b-or-large-company.md,Scenario: Enterprise B2B or Large-Company Launch,knowledge-based,2026-12-03,3231,6,RP-22,P2
+09-scenarios/09-creator-content-book-or-course.md,"Scenario: Launching Creator Content — a Book, Course or Paid Content",knowledge-based,2026-12-03,2840,0,RP-24,P2
+09-scenarios/10-games.md,Scenario: Launching a Game,knowledge-based,2026-12-03,2877,2,RP-24,P2
+10-case-studies/README.md,Case Studies: Index and Method,knowledge-based,2026-12-03,1974,11,RP-30,P3
+10-case-studies/01-open-source-and-developer-tools.md,Case Studies: Open-Source and Developer-Tool Launches,knowledge-based,2026-11-28,5073,26,RP-06,P1
+10-case-studies/02-startups-and-saas.md,Case Studies: Startups and SaaS,knowledge-based,2026-11-28,5345,12,RP-07,P1
+10-case-studies/03-ai-launches.md,AI Launch Case Studies (2022–2026),knowledge-based,2026-11-28,5506,13,RP-08,P1
+10-case-studies/04-consumer-hardware-and-crowdfunding.md,"Consumer, Hardware and Crowdfunding Launch Case Studies",knowledge-based,2026-12-03,2538,5,RP-09,P1
+10-case-studies/05-failed-and-troubled-launches.md,Failed and Troubled Launch Case Studies,knowledge-based,2026-12-03,3637,4,RP-09,P1
+10-case-studies/06-patterns-across-cases.md,Patterns Across the Case Studies,knowledge-based,2026-12-03,3528,6,RP-30,P3
+11-templates/README.md,Templates,knowledge-based,2026-12-03,664,2,RP-20,P2
+11-templates/show-hn-post.md,Template: Show HN Post,knowledge-based,2026-12-03,1564,3,RP-02,P1
+11-templates/product-hunt-kit.md,Template: Product Hunt Launch Kit,knowledge-based,2026-12-03,1611,1,RP-02,P1
+11-templates/reddit-posts.md,Template: Reddit Posts,knowledge-based,2026-12-03,1392,2,RP-02,P1
+11-templates/x-launch-thread.md,Template: X Launch Thread,knowledge-based,2026-12-03,1413,2,RP-02,P1
+11-templates/linkedin-launch-post.md,Template: LinkedIn Launch Post,knowledge-based,2026-12-03,1473,0,RP-19,P2
+11-templates/launch-blog-post.md,Template: Launch Blog Post,knowledge-based,2026-12-03,1693,0,RP-19,P2
+11-templates/launch-email-sequence.md,Template: Launch Email Sequence,knowledge-based,2026-12-03,2053,0,RP-19,P2
+11-templates/press-release-and-journalist-pitch.md,Press Release and Journalist Pitch,knowledge-based,2026-12-03,1856,0,RP-20,P2
+11-templates/influencer-and-newsletter-outreach.md,"Influencer, Newsletter and Podcast Outreach",knowledge-based,2026-12-03,1664,1,RP-20,P2
+11-templates/readme-template.md,Template: README,knowledge-based,2026-12-03,1416,1,RP-02,P1
+11-templates/landing-page-copy.md,Template: Landing Page Copy,knowledge-based,2026-12-03,1694,0,RP-19,P2
+11-templates/launch-video-script.md,Template: Launch Video Script,knowledge-based,2026-12-03,1589,0,RP-19,P2
+11-templates/sponsor-and-investor-pitch.md,Sponsor and Investor Pitch,knowledge-based,2026-12-03,1513,0,RP-20,P2
+11-templates/supporter-mobilization-messages.md,Supporter Mobilization Messages,knowledge-based,2026-12-03,1519,2,RP-20,P2
+12-checklists/master-launch-checklist.md,Master Launch Checklist,knowledge-based,2026-11-28,8236,2,RP-28,P3
+12-checklists/launch-readiness-scorecard.md,Launch Readiness Scorecard,knowledge-based,2026-11-28,4604,0,RP-28,P3
+12-checklists/channel-submission-tracker.md,Channel Submission Tracker,knowledge-based,2026-12-03,1467,5,RP-29,P3
+12-checklists/launch-day-checklist.md,Launch-Day Checklist,knowledge-based,2026-11-28,1271,2,RP-28,P3
+13-risks-ethics-anti-patterns/01-why-launches-fail.md,Why Launches Fail,knowledge-based,2026-12-03,2561,3,RP-01,P1
+13-risks-ethics-anti-patterns/02-anti-patterns-and-myths.md,Anti-Patterns and Myths,knowledge-based,2026-12-03,2081,2,RP-01,P1
+13-risks-ethics-anti-patterns/03-ethics-legal-and-platform-rules.md,"Ethics, Legal and Platform Rules",knowledge-based,2026-12-03,2915,9,RP-01,P1
